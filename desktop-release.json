@@ -1,0 +1,12 @@
+{
+  "name": "tm-manager",
+  "version": "0.2.13",
+  "module": "tm_manager",
+  "python_path": "src",
+  "entry": "tm_manager.main:main",
+  "icon": "se.danielnylander.tm-manager",
+  "description": "Manage local Translation Memory files (TMX)",
+  "deb_depends": "gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi",
+  "rpm_depends": "gtk4, libadwaita, python3 >= 3.10, python3-gobject",
+  "license": "GPL-3.0-or-later"
+}

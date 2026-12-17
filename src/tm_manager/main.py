@@ -15,8 +15,8 @@ gi.require_version("Adw", "1")
 from gi.repository import Adw, Gio, GLib, Gtk  # noqa: E402
 
 from .tmx import (TMXFile, TranslationUnit, import_po, import_xliff,
-from tm_manager.accessibility import AccessibilityManager
                    import_ts, export_po)
+from tm_manager.accessibility import AccessibilityManager
 
 # i18n
 LOCALE_DIR = str(Path(__file__).parent.parent.parent / "po")
@@ -436,9 +436,9 @@ class TMManagerApp(Adw.Application):
     def __init__(self):
         super().__init__(
             application_id="se.danielnylander.TMManager",
-        GLib.set_application_name(_("Translation Memory Manager"))
             flags=Gio.ApplicationFlags.HANDLES_OPEN,
         )
+        GLib.set_application_name(_("Translation Memory Manager"))
         self.win = None
 
     def do_startup(self):
