@@ -35,3 +35,7 @@ tm-manager = "tm_manager.main:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.data-files]
+"share/icons/hicolor/scalable/apps" = ["data/icons/se.danielnylander.TMManager.svg", "data/icons/se.danielnylander.tm-manager.svg", "data/icons/tm-manager.svg"]
+"share/applications" = ["data/se.danielnylander.TMManager.desktop"]
